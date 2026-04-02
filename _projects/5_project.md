@@ -2,19 +2,21 @@
 layout: page
 title: Rate My Peer (MERN Stack Web and Mobile App)
 description: Cross-platform peer-review platform built by an 8-member team with rapid delivery.
-img: assets/img/9.jpg
+img: assets/img/projects/rate_my_peer_cover.png
 importance: 5
 category: engineering
 ---
 
-**Rate My Peer** was a six-week, team-based build of a peer-review platform with both web and mobile experiences.
+**Rate My Peer** was a six-week team build of a peer-review platform delivered for both web and mobile.
+
+![Rate My Peer presentation cover](/assets/img/projects/rate_my_peer_cover.png)
 
 ## Highlights
 
-- Directed an 8-member cross-functional team from planning through delivery.
-- Led transition from MongoDB to PostgreSQL to improve performance and maintainability.
-- Built structured communication and progress tracking workflows in Discord.
-- Delivered working web and mobile versions on schedule.
+- Directed an 8-member cross-functional team from planning to launch.
+- Led migration from MongoDB to PostgreSQL to improve reliability and performance.
+- Maintained structured communication and progress tracking for rapid execution.
+- Delivered production-ready web and mobile experiences on schedule.
 
 ## Resources
 

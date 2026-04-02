@@ -1,27 +1,7 @@
 # socials will be displayed in the order they are defined here
 
-# Point this to your actual resume PDF once you upload it.
-# Recommended path: assets/pdf/Adam_Bawatneh_Resume.pdf
 cv_pdf: /assets/pdf/Resume.pdf
-
-# Your email address
 email: Adam.Bawatneh@ucf.edu
-
-# Your GitHub username
 github_username: Adam-12-0
-
-# Your LinkedIn username (the part after /in/)
 linkedin_username: adam-bawatneh-221a61290
-
-# Optional: show RSS icon
 rss_icon: false
-
-# IMPORTANT: Remove template-specific IDs unless they are truly yours
-# scholar_userid: qc6CJjYAAAAJ
-# inspirehep_id: 1010907
-
-# Remove the template "custom_social" (it points to Einstein and looks copied)
-# custom_social:
-#   logo: ...
-#   title: ...
-#   url: ...

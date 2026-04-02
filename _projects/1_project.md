@@ -1,22 +1,31 @@
 ---
 layout: page
 title: Social Reasoning and Theory of Mind Benchmarking for LLMs
-description: Ongoing PhD research on social reasoning, belief modeling, and benchmark design in large language models.
-img: assets/img/10.jpg
+description: Ongoing PhD research on benchmark design, belief-structure evaluation, and social reasoning in LLMs.
+img: assets/img/projects/omnitom_pipeline.png
 importance: 1
 category: research
 ---
 
-This ongoing PhD research project develops a diagnostic benchmark for **Theory of Mind** and social reasoning in LLMs.
+This ongoing PhD project develops a diagnostic framework for **Theory of Mind** and social reasoning in LLMs.
 
-## Scope
+![OmniToM-style evaluation workflow](/assets/img/projects/omnitom_pipeline.png)
 
-- Design evaluation protocols for multi-actor belief tracking and social-context reasoning.
-- Compare LLM families to identify systematic failures in social reasoning consistency.
-- Build human-calibrated annotation and validation workflows for reliable large-scale auditing.
+## Current Focus
 
-## Current Status
+- Designing evaluation protocols for multi-actor belief tracking.
+- Building schema-driven labeling systems for interpretable auditing.
+- Improving benchmark reliability through calibrated annotation workflows.
+- Studying reasoning consistency across model families and prompting setups.
 
-- Active research project.
-- Materials and code are currently private while work is under preparation.
-- Public details are intentionally limited at this stage.
+## Skills Developed Through This Work
+
+- Benchmark architecture and evaluation design.
+- Annotation management and quality-control processes.
+- Story-level error analysis and structured failure taxonomy development.
+- End-to-end experiment operations for large model audits.
+
+## Status
+
+- Active, unpublished research.
+- Public details are intentionally limited while work is under preparation.

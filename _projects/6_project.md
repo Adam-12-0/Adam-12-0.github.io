@@ -2,12 +2,14 @@
 layout: page
 title: Contacts Manager (LAMP Stack Web App)
 description: Team-built LAMP web application with accessibility focus and production deployment.
-img: assets/img/8.jpg
+img: assets/img/projects/contacts_cover.png
 importance: 6
 category: engineering
 ---
 
 **Contacts Manager** was a fast-cycle team project focused on production-ready web engineering with accessibility and UX quality.
+
+![Contacts Manager presentation cover](/assets/img/projects/contacts_cover.png)
 
 ## Highlights
 

@@ -2,12 +2,14 @@
 layout: page
 title: CLEAR - Comparative Learning and Evaluation of AI and Traditional Denoisers
 description: Comparative denoising study on large-scale UCF-101 video data with CV quality metrics.
-img: assets/img/6.jpg
+img: assets/img/projects/clear_cover.png
 importance: 4
 category: research
 ---
 
-**CLEAR** compared AI-based and traditional denoising methods under diverse noise conditions on large video datasets.
+**CLEAR** compared AI-based and traditional denoising methods under diverse noise conditions on large-scale video data.
+
+![CLEAR paper overview](/assets/img/projects/clear_cover.png)
 
 ## Highlights
 
