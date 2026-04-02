@@ -5,6 +5,7 @@ description: Ongoing PhD research on benchmark design, belief-structure evaluati
 img: assets/img/projects/omnitom_pipeline.png
 importance: 1
 category: research
+published: false
 ---
 
 This ongoing PhD project develops a diagnostic framework for **Theory of Mind** and social reasoning in LLMs.

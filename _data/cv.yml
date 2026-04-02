@@ -80,12 +80,6 @@
 - title: Selected Documented Projects
   type: time_table
   contents:
-    - title: Social Reasoning and Theory of Mind Benchmarking for LLMs
-      year: Oct 2025 - Present
-      description:
-        - Developing a diagnostic benchmarking framework to evaluate social reasoning in LLMs.
-        - Evaluating LLM architectures for systemic failures in multi-actor social reasoning.
-        - Active project; materials are currently private while research is under preparation.
     - title: DETECT - Deception Tracking Through Eye Cues Technology
       year: Aug 2024 - Apr 2025
       description:
