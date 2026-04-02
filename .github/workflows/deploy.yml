@@ -90,10 +90,21 @@ jobs:
           value: ${{ github.repository }}
       - name: Install and Build 🔧
         run: |
+          set -o pipefail
           sudo apt-get update && sudo apt-get install -y imagemagick
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
-          bundle exec jekyll build
+          bundle exec jekyll build --trace 2>&1 | tee /tmp/jekyll-build.log
+      - name: Annotate build failure details
+        if: ${{ failure() }}
+        run: |
+          if [ -f /tmp/jekyll-build.log ]; then
+            tail -n 80 /tmp/jekyll-build.log > /tmp/jekyll-build-tail.txt
+            msg=$(tr '\n' ' ' < /tmp/jekyll-build-tail.txt | sed 's/%/%25/g; s/\r/%0D/g; s/\n/%0A/g')
+            echo "::error title=Jekyll build tail::$msg"
+          else
+            echo "::error title=Jekyll build tail::No build log file was generated."
+          fi
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss
