@@ -41,26 +41,36 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-social-reasoning-and-theory-of-mind-benchmarking",
-          title: 'Social Reasoning and Theory of Mind Benchmarking',
-          description: "Diagnostic benchmark development for multi-actor social reasoning in large language models.",
+          section: "News",},{id: "projects-social-reasoning-and-theory-of-mind-benchmarking-for-llms",
+          title: 'Social Reasoning and Theory of Mind Benchmarking for LLMs',
+          description: "Ongoing PhD research on social reasoning, belief modeling, and benchmark design in large language models.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
             },},{id: "projects-detect-deception-tracking-through-eye-cues-technology",
           title: 'DETECT - Deception Tracking Through Eye Cues Technology',
-          description: "Real-time deception detection using gaze and facial behavior signals with end-to-end deployment.",
+          description: "Faculty-advised real-time deception detection platform using gaze and facial behavior signals.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
             },},{id: "projects-bias-101-mitigating-bias-in-ucf-101",
           title: 'BIAS-101 - Mitigating Bias in UCF-101',
-          description: "Demographic bias analysis and dataset balancing for action-recognition research.",
+          description: "Dataset-level demographic bias auditing and rebalancing pipeline for action recognition.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
-            },},{id: "projects-clear-video-denoising-evaluation-on-ucf-101",
-          title: 'CLEAR - Video Denoising Evaluation on UCF-101',
-          description: "Comparative evaluation of traditional and AI-based denoising pipelines for action-recognition data.",
+            },},{id: "projects-clear-comparative-learning-and-evaluation-of-ai-and-traditional-denoisers",
+          title: 'CLEAR - Comparative Learning and Evaluation of AI and Traditional Denoisers',
+          description: "Comparative denoising study on large-scale UCF-101 video data with CV quality metrics.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_project/";
+            },},{id: "projects-rate-my-peer-mern-stack-web-and-mobile-app",
+          title: 'Rate My Peer (MERN Stack Web and Mobile App)',
+          description: "Cross-platform peer-review platform built by an 8-member team with rapid delivery.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_project/";
+            },},{id: "projects-contacts-manager-lamp-stack-web-app",
+          title: 'Contacts Manager (LAMP Stack Web App)',
+          description: "Team-built LAMP web application with accessibility focus and production deployment.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_project/";
             },},{
         id: 'social-cv',
         title: 'CV',
