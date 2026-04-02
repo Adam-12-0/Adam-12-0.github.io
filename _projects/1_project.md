@@ -1,26 +1,22 @@
 ---
 layout: page
-title: Social Reasoning and Theory of Mind Benchmarking
-description: Diagnostic benchmark development for multi-actor social reasoning in large language models.
+title: Social Reasoning and Theory of Mind Benchmarking for LLMs
+description: Ongoing PhD research on social reasoning, belief modeling, and benchmark design in large language models.
 img: assets/img/10.jpg
 importance: 1
 category: research
 ---
 
-This project focuses on building a diagnostic benchmark for **Theory of Mind** and social reasoning in LLMs.
+This ongoing PhD research project develops a diagnostic benchmark for **Theory of Mind** and social reasoning in LLMs.
 
 ## Scope
 
 - Design evaluation protocols for multi-actor belief tracking and social-context reasoning.
-- Compare performance across model families to identify systematic failure modes.
-- Build a structured annotation and validation workflow for research-grade dataset quality.
+- Compare LLM families to identify systematic failures in social reasoning consistency.
+- Build human-calibrated annotation and validation workflows for reliable large-scale auditing.
 
-## Current Focus
+## Current Status
 
-- Scenario design for high-ambiguity social interactions.
-- Error taxonomy and failure-mode analysis.
-- Pipeline development for scalable benchmark evaluation.
-
-## Outcome
-
-This work supports more reliable and interpretable evaluation for socially grounded LLM behavior.
+- Active research project.
+- Materials and code are currently private while work is under preparation.
+- Public details are intentionally limited at this stage.

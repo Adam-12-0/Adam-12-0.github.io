@@ -10,105 +10,136 @@
     - name: Phone
       value: (718) 781-7009
     - name: LinkedIn
-      value: <a href="https://www.linkedin.com/in/adam-bawatneh-221a61290/" target="_blank">adam-bawatneh-221a61290</a>
-    - name: LinkedIn Headline
-      value: Student at University of Central Florida
+      value: <a href="https://www.linkedin.com/in/adam-bawatneh-221a61290/" target="_blank">linkedin.com/in/adam-bawatneh-221a61290</a>
     - name: GitHub
       value: <a href="https://github.com/Adam-12-0" target="_blank">github.com/Adam-12-0</a>
 
 - title: Summary
   type: list
   contents:
-    - PhD Computer Science student at the University of Central Florida focused on AI research in Computer Vision and NLP.
+    - PhD Computer Science student at the University of Central Florida focused on AI research in Computer Vision and Natural Language Processing.
+    - 4.00 GPA with research emphasis in social reasoning, language model evaluation, and benchmark design.
     - Experienced in LLM-based inference, evaluation, and research pipelines across local clusters and API-based systems.
-    - Currently seeking AI Research and Machine Learning internship opportunities.
 
 - title: Education
   type: time_table
   contents:
     - title: Doctor of Philosophy (PhD), Computer Science
       institution: University of Central Florida (UCF), Orlando, FL
-      year: Fall 2025 - Present
+      year: Aug 2025 - May 2029 (Expected)
       description:
         - GPA: 4.00
-        - Research emphasis in AI, with focus areas in social reasoning, language model evaluation, and benchmark design.
+        - Reasoning and mental-state understanding in large language models.
+        - Evaluation of reasoning consistency and narrative understanding.
+        - LLM inference via APIs and local/cluster-based execution.
     - title: Bachelor of Science, Computer Science
       institution: University of Central Florida (UCF), Orlando, FL
-      year: Spring 2025
+      year: Aug 2022 - May 2025
+      description:
+        - GPA: 4.00
+        - Activities: LEAD Scholars Academy, Muslim Student Association.
+    - title: Associate of Arts (AA)
+      institution: Valencia College, Orlando, FL
+      year: Jan 2020 - May 2022
+      description:
+        - GPA: 4.00
+        - Dual-enrolled.
+        - Activities: Seneff Honors College.
 
 - title: Experience
   type: time_table
   contents:
-    - title: Undergraduate Teaching Assistant
-      institution: University of Central Florida
-      year: May 2023 - Spring 2025
+    - title: Teaching Assistant (Part-time)
+      institution: University of Central Florida, Orlando, FL (Hybrid)
+      year: May 2023 - May 2025
       description:
-        - Led labs and instruction for C, Python, and Java within the CS curriculum.
-        - Mentored first-time programmers and translated complex topics into accessible guidance.
-        - Graded assignments and provided detailed feedback through office hours and email support.
-        - Collaborated with instructors across large course sections supporting 1500+ students.
-    - title: Independent AI Consulting / Applied AI Exploration
-      institution: Independent
-      year: Jan 2024 - Mar 2024
+        - Supported instruction and labs for C, Python, and Java across large course sections.
+        - Provided timely feedback, office-hour support, and academic coaching for 1500+ students.
+        - Reinforced student learning through regular check-ins, assessments, and guided practice.
+    - title: Artificial Intelligence Intern
+      institution: The Good Samaritan Institute, Santa Rosa Beach, FL (Remote)
+      year: Jan 2024 - Apr 2024
       description:
-        - Explored integration of AI tools into workflow automation and decision-support pipelines.
-        - Conducted hands-on experimentation with LLM systems for coding, analysis, and productivity workflows.
+        - Built AI-assisted workflow integration projects, including automation between Canvas LMS and Outlook.
+        - Applied GPT-4, Claude, and cloud tooling (AWS/GCP, Zapier) for scalable process automation.
+        - Contributed across the full lifecycle from concept design to implementation and testing.
+    - title: Garage Employee (Part-time)
+      institution: Wedgefield Golf and Country Club, Orlando, FL (On-site)
+      year: Dec 2021 - Jul 2023
+      description:
+        - Delivered facilities, operations, and customer support tasks in a fast-paced environment.
+        - Assisted management with deliveries, landscaping, maintenance, and service issue resolution.
 
-- title: Research Projects
+- title: Current Research Areas
+  type: list
+  contents:
+    - Theory of Mind benchmarking for social reasoning and belief modeling in LLMs.
+    - Language model evaluation across open- and closed-source model families.
+    - Human-calibrated benchmark design for robust and scalable model auditing.
+
+- title: Selected Documented Projects
   type: time_table
   contents:
     - title: Social Reasoning and Theory of Mind Benchmarking for LLMs
       year: Oct 2025 - Present
       description:
-        - Developing a diagnostic benchmark to evaluate social reasoning in large language models.
-        - Evaluating model families to identify systemic failures in multi-actor belief tracking.
-        - Leading annotators curating and validating complex datasets for large-scale model auditing.
-    - title: BIAS-101 - Mitigating Bias in UCF-101 Action Recognition Dataset
-      year: Jan 2025 - Apr 2025
-      description:
-        - Investigated demographic bias across gender, age, and race in the UCF-101 dataset.
-        - Built a multimodal annotation pipeline with CLIP and LLaVA.
-        - Filtered 85k+ videos through the YouTube API and added 2k+ clips for better dataset balance.
+        - Developing a diagnostic benchmarking framework to evaluate social reasoning in LLMs.
+        - Evaluating LLM architectures for systemic failures in multi-actor social reasoning.
+        - Active project; materials are currently private while research is under preparation.
     - title: DETECT - Deception Tracking Through Eye Cues Technology
       year: Aug 2024 - Apr 2025
       description:
-        - Directed a 9-month faculty-advised behavioral research initiative with a 6-member team.
-        - Built a real-time deception detection system using MediaPipe facial tracking.
-        - Developed and deployed a full-stack system with Astro, Go, PostgreSQL, Docker, and DigitalOcean.
-        - Engineered gaze tracking with 80%+ accuracy using affine stabilization.
+        - Project manager for a 9-month faculty-advised initiative leading a 6-member team.
+        - Built a real-time AI-based deception detection system using MediaPipe FaceMesh and gaze analysis.
+        - Full-stack architecture with Astro, Go, PostgreSQL, Docker, and DigitalOcean deployment.
+        - Links: <a href="https://youtu.be/tCJKguK-vuw" target="_blank">Demo Video</a> | <a href="https://github.com/bingKegeta/DETECT.js" target="_blank">Frontend Repo</a> | <a href="https://github.com/bingKegeta/DETECT.go" target="_blank">Backend Repo</a> | <a href="https://github.com/bingKegeta/DETECT" target="_blank">Research Repo</a>
+    - title: BIAS-101 - Mitigating Bias in UCF-101 Action Recognition Dataset
+      year: Jan 2025 - Apr 2025
+      description:
+        - Audited demographic bias and built a CLIP/LLaVA annotation workflow with majority-vote smoothing.
+        - Filtered 85k+ videos and added 2k+ clips to rebalance the dataset subset.
+        - Links: <a href="https://github.com/Adam-12-0/BIAS-101" target="_blank">Project Repo</a> | <a href="/assets/files/projects/bias101_paper.pdf" target="_blank">Paper (PDF)</a>
+    - title: CLEAR - Comparative Learning and Evaluation of AI and Traditional Denoisers
+      year: Oct 2024 - Nov 2024
+      description:
+        - Led denoising comparisons across diverse noise conditions on 13k+ videos.
+        - Benchmarked outputs with PSNR, SSIM, and VIF using GPU-accelerated workflows.
+        - Links: <a href="https://github.com/Adam-12-0/CLEAR" target="_blank">Project Repo</a> | <a href="/assets/files/projects/clear_paper.pdf" target="_blank">Paper (PDF)</a>
+    - title: Rate My Peer (MERN Stack Web and Mobile App)
+      year: Jun 2024 - Jul 2024
+      description:
+        - Directed an 8-member team delivering web and mobile peer-review products in 6 weeks.
+        - Led database migration decisions and maintained structured team execution.
+        - Links: <a href="https://github.com/muzamil-dev/Peer-Review-MERN-Stack" target="_blank">Project Repo</a> | <a href="/assets/files/projects/rate_my_peer_slides.pptx" target="_blank">Slides (PPTX)</a>
+    - title: Contacts Manager (LAMP Stack Web App)
+      year: May 2024 - Jun 2024
+      description:
+        - Led a 4-person team to deliver a LAMP application with dynamic search and accessibility emphasis.
+        - Managed deployment and domain setup on DigitalOcean.
+        - Links: <a href="https://github.com/Adam-12-0/contactManager-10" target="_blank">Project Repo</a> | <a href="/assets/files/projects/contacts_manager_presentation.pdf" target="_blank">Presentation (PDF)</a>
 
 - title: Technical Skills
   type: nested_list
   contents:
     - title: Programming
       items:
-        - Python, C/C++, Java, JavaScript
+        - Python, C/C++, Java, JavaScript, PHP, SQL
     - title: AI and ML
       items:
-        - PyTorch, LLM inference, model evaluation, Computer Vision, NLP
-    - title: Platforms and Tools
+        - PyTorch, TensorFlow, Scikit-Learn, Computer Vision, NLP, Applied Machine Learning
+    - title: Web and Systems
       items:
-        - Git, Linux, LaTeX, Google Docs/Sheets/Slides, GPT, Gemini, Claude
-    - title: Workflows
+        - MERN Stack, LAMP Stack, Docker, PostgreSQL, MySQL, DigitalOcean
+    - title: Cloud and Platforms
       items:
-        - Agile and Waterfall development, collaborative research and experimentation workflows
-
-- title: Open Source and Repositories
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/Adam-12-0/Adam-12-0.github.io" target="_blank">Adam-12-0.github.io</a>
-      year: 2026
-      description: Personal academic website built on al-folio and deployed via GitHub Pages.
-    - title: <a href="https://github.com/Adam-12-0/BIAS-101" target="_blank">BIAS-101</a>
-      year: 2025
-      description: Research code and project artifacts for demographic bias analysis in action recognition data.
-    - title: <a href="https://github.com/Adam-12-0/CLEAR" target="_blank">CLEAR</a>
-      year: 2024
-      description: Video denoising comparison project evaluating traditional and AI-based methods on UCF-101.
+        - AWS, GCP, APIs, Zapier, GPT, Claude, Gemini
+    - title: Tools and Workflow
+      items:
+        - Git, Linux, LaTeX, Jira, Agile/Waterfall, collaborative research workflows
 
 - title: Research Interests
   type: list
   contents:
-    - Theory of Mind and social reasoning in language models
-    - Benchmarking and robust evaluation design for LLM systems
-    - Computer Vision and multimodal AI pipelines
+    - Social reasoning and Theory of Mind in language models.
+    - Robust benchmark design and evaluation methodology for LLM systems.
+    - Multimodal AI pipelines across Computer Vision and NLP.

@@ -1,25 +1,28 @@
 ---
 layout: page
 title: DETECT - Deception Tracking Through Eye Cues Technology
-description: Real-time deception detection using gaze and facial behavior signals with end-to-end deployment.
+description: Faculty-advised real-time deception detection platform using gaze and facial behavior signals.
 img: assets/img/11.jpg
 importance: 2
 category: research
 ---
 
-**DETECT** was a 9-month, faculty-advised applied AI project where I led a 6-member team.
+**DETECT** was a 9-month, faculty-advised project where I managed a 6-member team and contributed across research, infrastructure, and modeling.
 
 ## Highlights
 
-- Built a real-time deception detection system using MediaPipe-based facial and eye tracking.
-- Engineered a gaze-tracking pipeline with affine stabilization for robust signal extraction.
+- Built a real-time AI-based deception detection system using MediaPipe FaceMesh and gaze analysis.
+- Directed full-stack development with Astro (frontend), Go (backend), and PostgreSQL.
+- Containerized with Docker and deployed on DigitalOcean VPS.
+- Engineered a gaze-tracking pipeline with Savitzky-Golay filtering and affine stabilization.
 - Achieved 80%+ accuracy under the project's evaluation setup.
-- Managed agile planning and integration using Jira and GitHub.
+- Managed Agile execution in Jira/GitHub, including sprint planning, reviews, and integration.
 
-## Stack
+## Resources
 
-- Astro, Go, PostgreSQL
-- Docker, DigitalOcean
-- Computer vision and behavioral signal modeling
-
-This project combined research, engineering, and delivery in a production-style workflow.
+- Demo video: <a href="https://youtu.be/tCJKguK-vuw" target="_blank">YouTube</a>
+- Frontend repo: <a href="https://github.com/bingKegeta/DETECT.js" target="_blank">bingKegeta/DETECT.js</a>
+- Backend repo: <a href="https://github.com/bingKegeta/DETECT.go" target="_blank">bingKegeta/DETECT.go</a>
+- Research repo: <a href="https://github.com/bingKegeta/DETECT" target="_blank">bingKegeta/DETECT</a>
+- Design document: <a href="/assets/files/projects/detect_design_document.docx" target="_blank">DOCX</a>
+- Demo slides: <a href="/assets/files/projects/detect_demo_slides.pptx" target="_blank">PPTX</a>
