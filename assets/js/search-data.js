@@ -48,12 +48,7 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-social-reasoning-and-theory-of-mind-benchmarking-for-llms",
-          title: 'Social Reasoning and Theory of Mind Benchmarking for LLMs',
-          description: "Ongoing PhD research on benchmark design, belief-structure evaluation, and social reasoning in LLMs.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-detect-deception-tracking-through-eye-cues-technology",
+          section: "News",},{id: "projects-detect-deception-tracking-through-eye-cues-technology",
           title: 'DETECT - Deception Tracking Through Eye Cues Technology',
           description: "Faculty-advised real-time deception detection platform using gaze and facial behavior signals.",
           section: "Projects",handler: () => {
