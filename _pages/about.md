@@ -22,7 +22,9 @@ latest_posts:
 ---
 I am a PhD Computer Science student at the University of Central Florida focused on AI research in Computer Vision and Natural Language Processing.
 
-My work centers on building and evaluating research-grade machine learning pipelines, with recent emphasis on social reasoning benchmarks for LLMs and robust model evaluation design.
+My work centers on building and evaluating research-grade machine learning
+pipelines, with recent emphasis on social reasoning benchmarks for LLMs and robust
+model evaluation design.
 
 I have hands-on experience with both local/cluster and API-based inference workflows across modern model families.
 
