@@ -30,6 +30,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
+        },{id: "nav-skills",
+          title: "skills",
+          description: "Technical strengths and research capabilities.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/skills/";
+          },
         },{id: "news-a-simple-inline-announcement",
           title: 'A simple inline announcement.',
           description: "",
@@ -43,7 +50,7 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "projects-social-reasoning-and-theory-of-mind-benchmarking-for-llms",
           title: 'Social Reasoning and Theory of Mind Benchmarking for LLMs',
-          description: "Ongoing PhD research on social reasoning, belief modeling, and benchmark design in large language models.",
+          description: "Ongoing PhD research on benchmark design, belief-structure evaluation, and social reasoning in LLMs.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
             },},{id: "projects-detect-deception-tracking-through-eye-cues-technology",
