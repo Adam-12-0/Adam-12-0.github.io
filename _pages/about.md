@@ -20,6 +20,7 @@ announcements:
 latest_posts:
   enabled: false
 ---
+
 I am a PhD Computer Science student at the University of Central Florida focused on AI research in Computer Vision and Natural Language Processing.
 
 My work centers on building and evaluating research-grade machine learning
