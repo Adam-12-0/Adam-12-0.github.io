@@ -13,8 +13,8 @@ github_username: Adam-12-0
 # Your LinkedIn username (the part after /in/)
 linkedin_username: adam-bawatneh-221a61290
 
-# Optional: show RSS icon (fine to keep)
-rss_icon: true
+# Optional: show RSS icon
+rss_icon: false
 
 # IMPORTANT: Remove template-specific IDs unless they are truly yours
 # scholar_userid: qc6CJjYAAAAJ

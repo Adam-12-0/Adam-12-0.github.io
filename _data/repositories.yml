@@ -1,14 +1,11 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - Adam-12-0
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - Adam-12-0/Adam-12-0.github.io
+  - Adam-12-0/BIAS-101
+  - Adam-12-0/CLEAR
+  - Adam-12-0/REASON
+  - Adam-12-0/contactManager-10

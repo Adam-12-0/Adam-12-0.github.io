@@ -2,96 +2,111 @@
   type: map
   contents:
     - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
+      value: Adam Bawatneh
+    - name: Location
+      value: Orlando, FL
+    - name: Email
+      value: <a href="mailto:Adam.Bawatneh@ucf.edu">Adam.Bawatneh@ucf.edu</a>
+    - name: Phone
+      value: (718) 781-7009
+    - name: LinkedIn
+      value: <a href="https://www.linkedin.com/in/adam-bawatneh-221a61290/" target="_blank">adam-bawatneh-221a61290</a>
+    - name: GitHub
+      value: <a href="https://github.com/Adam-12-0" target="_blank">github.com/Adam-12-0</a>
+
+- title: Summary
+  type: list
+  contents:
+    - PhD Computer Science student at the University of Central Florida focused on AI research in Computer Vision and NLP.
+    - Experienced in LLM-based inference, evaluation, and research pipelines across local clusters and API-based systems.
+    - Currently seeking AI Research and Machine Learning internship opportunities.
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
+    - title: Doctor of Philosophy (PhD), Computer Science
+      institution: University of Central Florida (UCF), Orlando, FL
+      year: Fall 2025 - Present
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
+        - GPA: 4.00
+        - Research emphasis in AI, with focus areas in social reasoning, language model evaluation, and benchmark design.
+    - title: Bachelor of Science, Computer Science
+      institution: University of Central Florida (UCF), Orlando, FL
+      year: Spring 2025
 
 - title: Experience
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+    - title: Undergraduate Teaching Assistant
+      institution: University of Central Florida
+      year: May 2023 - Spring 2025
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
+        - Led labs and instruction for C, Python, and Java within the CS curriculum.
+        - Mentored first-time programmers and translated complex topics into accessible guidance.
+        - Graded assignments and provided detailed feedback through office hours and email support.
+        - Collaborated with instructors across large course sections supporting 1500+ students.
+    - title: Independent AI Consulting / Applied AI Exploration
+      institution: Independent
+      year: Jan 2024 - Mar 2024
       description:
-        - Description 1.
-        - Description 2.
+        - Explored integration of AI tools into workflow automation and decision-support pipelines.
+        - Conducted hands-on experimentation with LLM systems for coding, analysis, and productivity workflows.
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
+- title: Research Projects
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: Social Reasoning and Theory of Mind Benchmarking for LLMs
+      year: Oct 2025 - Present
+      description:
+        - Developing a diagnostic benchmark to evaluate social reasoning in large language models.
+        - Evaluating model families to identify systemic failures in multi-actor belief tracking.
+        - Leading annotators curating and validating complex datasets for large-scale model auditing.
+    - title: BIAS-101 - Mitigating Bias in UCF-101 Action Recognition Dataset
+      year: Jan 2025 - Apr 2025
+      description:
+        - Investigated demographic bias across gender, age, and race in the UCF-101 dataset.
+        - Built a multimodal annotation pipeline with CLIP and LLaVA.
+        - Filtered 85k+ videos through the YouTube API and added 2k+ clips for better dataset balance.
+    - title: DETECT - Deception Tracking Through Eye Cues Technology
+      year: Aug 2024 - Apr 2025
+      description:
+        - Directed a 9-month faculty-advised behavioral research initiative with a 6-member team.
+        - Built a real-time deception detection system using MediaPipe facial tracking.
+        - Developed and deployed a full-stack system with Astro, Go, PostgreSQL, Docker, and DigitalOcean.
+        - Engineered gaze tracking with 80%+ accuracy using affine stabilization.
 
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
-
-- title: Academic Interests
+- title: Technical Skills
   type: nested_list
   contents:
-    - title: Topic 1.
+    - title: Programming
       items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+        - Python, C/C++, Java, JavaScript
+    - title: AI and ML
       items:
-        - Description 1.
-        - Description 2.
+        - PyTorch, LLM inference, model evaluation, Computer Vision, NLP
+    - title: Platforms and Tools
+      items:
+        - Git, Linux, LaTeX, Google Docs/Sheets/Slides, GPT, Gemini, Claude
+    - title: Workflows
+      items:
+        - Agile and Waterfall development, collaborative research and experimentation workflows
 
-- title: Other Interests
+- title: Open Source and Repositories
+  type: time_table
+  contents:
+    - title: <a href="https://github.com/Adam-12-0/Adam-12-0.github.io" target="_blank">Adam-12-0.github.io</a>
+      year: 2026
+      description: Personal academic website built on al-folio and deployed via GitHub Pages.
+    - title: <a href="https://github.com/Adam-12-0/BIAS-101" target="_blank">BIAS-101</a>
+      year: 2025
+      description: Research code and project artifacts for demographic bias analysis in action recognition data.
+    - title: <a href="https://github.com/Adam-12-0/CLEAR" target="_blank">CLEAR</a>
+      year: 2024
+      description: Video denoising comparison project evaluating traditional and AI-based methods on UCF-101.
+
+- title: Research Interests
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - Theory of Mind and social reasoning in language models
+    - Benchmarking and robust evaluation design for LLM systems
+    - Computer Vision and multimodal AI pipelines

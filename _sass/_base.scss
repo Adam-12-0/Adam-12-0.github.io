@@ -198,6 +198,14 @@ ul.task-list input[type="checkbox"] {
 .profile {
   width: 100%;
 
+  img.rounded-circle {
+    width: 100%;
+    max-width: 240px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border: 4px solid var(--global-divider-color);
+  }
+
   .more-info {
     margin-bottom: 5px;
     margin-top: 5px;

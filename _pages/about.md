@@ -20,10 +20,10 @@ announcements:
 latest_posts:
   enabled: false
 ---
-I am a PhD Computer Science student at the University of Central Florida specializing in Artificial Intelligence research,
-with a focus on Computer Vision and Natural Language Processing.
+I am a PhD Computer Science student at the University of Central Florida focused on AI research in Computer Vision and Natural Language Processing.
 
-My work involves building and evaluating AI systems, research-grade machine learning pipelines, and large-scale experiments.
-I have experience running both open- and closed-source LLM inference via APIs and local/cluster-based execution.
+My work centers on building and evaluating research-grade machine learning pipelines, with recent emphasis on social reasoning benchmarks for LLMs and robust model evaluation design.
+
+I have hands-on experience with both local/cluster and API-based inference workflows across modern model families.
 
 I am currently seeking AI Research and Machine Learning internship opportunities.
