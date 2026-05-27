@@ -2,7 +2,7 @@
 layout: page
 title: OmniToM - Benchmarking Theory of Mind in LLMs
 description: arXiv preprint introducing an explicit belief-structure benchmark for evaluating Theory of Mind in large language models.
-img: assets/img/projects/omnitom_figure1.png
+img: assets/img/projects/omnitom_paper_preview.png
 importance: 1
 category: research
 keywords: OmniToM, Theory of Mind, large language models, LLM evaluation, belief modeling, social reasoning, Adam Bawatneh, Adam Bawanthe
@@ -10,7 +10,7 @@ keywords: OmniToM, Theory of Mind, large language models, LLM evaluation, belief
 
 **OmniToM** is my arXiv preprint on evaluating Theory of Mind in large language models through explicit belief-structure modeling rather than endpoint question answering alone.
 
-![OmniToM gap analysis between endpoint QA and explicit belief reconstruction](/assets/img/projects/omnitom_figure1.png)
+![First page preview of the OmniToM arXiv preprint](/assets/img/projects/omnitom_paper_preview.png)
 
 ## Paper
 
