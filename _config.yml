@@ -2,7 +2,7 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: "" # leave blank so the full name is used
+title: Adam Bawatneh
 first_name: Adam
 middle_name: ""
 last_name: Bawatneh
@@ -11,14 +11,14 @@ contact_note: >
   Best way to reach me is by email.
 
 description: >
-  PhD Computer Science student at the University of Central Florida specializing in AI research,
-  with a focus on Computer Vision and Natural Language Processing.
+  Adam Bawatneh is a PhD Computer Science student at the University of Central Florida
+  specializing in AI research, LLM evaluation, Theory of Mind, Computer Vision, and Natural Language Processing.
 
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 
-keywords: AI, Computer Vision, NLP, Machine Learning, PhD, University of Central Florida, LLMs, multimodal
+keywords: Adam Bawatneh, Adam Bawanthe, UCF, University of Central Florida, AI, Computer Vision, NLP, Machine Learning, PhD, LLMs, Theory of Mind, OmniToM, social reasoning, benchmark evaluation, multimodal
 lang: en
 icon: ⚛️
 
@@ -67,9 +67,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: /assets/img/adam.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification

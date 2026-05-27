@@ -21,9 +21,9 @@ latest_posts:
   enabled: false
 ---
 
-I am a PhD Computer Science student at the University of Central Florida focused on AI research across **Computer Vision**, **Natural Language Processing**, and **large language model evaluation**.
+I am Adam Bawatneh, a PhD Computer Science student at the University of Central Florida focused on AI research across **Computer Vision**, **Natural Language Processing**, and **large language model evaluation**.
 
-My current research centers on social reasoning and mental-state modeling in LLMs. I am developing stronger evaluation workflows for belief tracking, narrative consistency, and benchmark reliability. While this work is still under active development, it has helped me build practical skills in structured evaluation design, annotation operations, schema-driven analysis, and large-scale model auditing.
+My current research centers on social reasoning and mental-state modeling in LLMs. My recent arXiv preprint, <a href="https://arxiv.org/abs/2605.26322" target="_blank">OmniToM: Benchmarking Theory of Mind in LLMs via Explicit Belief Modeling</a>, introduces a benchmark for evaluating whether models can construct explicit actor-specific belief structures rather than only answer endpoint Theory of Mind questions.
 
 Across projects, I work from idea to delivery: framing research questions, building technical pipelines, coordinating teams, running experiments, and communicating results through papers, demos, and presentations.
 
