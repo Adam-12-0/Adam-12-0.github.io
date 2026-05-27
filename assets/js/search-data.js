@@ -48,7 +48,12 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-detect-deception-tracking-through-eye-cues-technology",
+          section: "News",},{id: "projects-omnitom-benchmarking-theory-of-mind-in-llms",
+          title: 'OmniToM - Benchmarking Theory of Mind in LLMs',
+          description: "arXiv preprint introducing an explicit belief-structure benchmark for evaluating Theory of Mind in large language models.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_project/";
+            },},{id: "projects-detect-deception-tracking-through-eye-cues-technology",
           title: 'DETECT - Deception Tracking Through Eye Cues Technology',
           description: "Faculty-advised real-time deception detection platform using gaze and facial behavior signals.",
           section: "Projects",handler: () => {
