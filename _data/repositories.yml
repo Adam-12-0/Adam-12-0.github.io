@@ -4,6 +4,7 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
+  - Adam-12-0/omnitom-benchmark
   - Adam-12-0/BIAS-101
   - Adam-12-0/CLEAR
   - Adam-12-0/REASON

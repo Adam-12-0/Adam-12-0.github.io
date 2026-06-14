@@ -1,14 +1,15 @@
 ---
 layout: page
 title: OmniToM - Benchmarking Theory of Mind in LLMs
-description: arXiv preprint introducing an explicit belief-structure benchmark for evaluating Theory of Mind in large language models.
+description: arXiv preprint, public project page, and benchmark release for explicit belief-structure evaluation of Theory of Mind in LLMs.
 img: assets/img/projects/omnitom_paper_preview.png
 importance: 1
 category: research
-keywords: OmniToM, Theory of Mind, large language models, LLM evaluation, belief modeling, social reasoning, Adam Bawatneh, Adam Bawanthe
+github: https://github.com/Adam-12-0/omnitom-benchmark
+keywords: OmniToM, Theory of Mind, large language models, LLM evaluation, belief modeling, social reasoning, benchmark, arXiv, Adam Bawatneh
 ---
 
-**OmniToM** is my arXiv preprint on evaluating Theory of Mind in large language models through explicit belief-structure modeling rather than endpoint question answering alone.
+**OmniToM** is my arXiv preprint and benchmark release for evaluating Theory of Mind in large language models through explicit belief-structure modeling rather than endpoint question answering alone.
 
 ![First page preview of the OmniToM arXiv preprint](/assets/img/projects/omnitom_paper_preview.png)
 
@@ -16,7 +17,10 @@ keywords: OmniToM, Theory of Mind, large language models, LLM evaluation, belief
 
 - **Title:** OmniToM: Benchmarking Theory of Mind in LLMs via Explicit Belief Modeling
 - **Authors:** Adam Bawatneh, Sagar Sapkota, Amrit Singh Bedi, Santu Karmaker, Mubarak Shah
-- **Preprint:** <a href="https://arxiv.org/abs/2605.26322" target="_blank">arXiv:2605.26322</a>
+- **arXiv:** <a href="https://arxiv.org/abs/2605.26322" target="_blank">arXiv:2605.26322</a>
+- **PDF:** <a href="https://arxiv.org/pdf/2605.26322" target="_blank">arXiv PDF</a>
+- **Project page:** <a href="https://adam-12-0.github.io/omnitom-project/" target="_blank">adam-12-0.github.io/omnitom-project</a>
+- **Benchmark release:** <a href="https://github.com/Adam-12-0/omnitom-benchmark" target="_blank">Adam-12-0/omnitom-benchmark</a>
 
 ## What OmniToM Measures
 
@@ -35,6 +39,7 @@ The benchmark uses a two-stage evaluation:
 - Includes **22,343** labeled belief propositions.
 - Uses a human-calibrated LLM-assisted annotation pipeline.
 - Evaluates both open-weight and API model families under zero-shot prompting.
+- Public release includes the benchmark JSONL file, Hugging Face dataset card, Croissant metadata, prompt builders, and replication scripts.
 
 ## Main Finding
 
