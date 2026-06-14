@@ -50,7 +50,7 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "projects-omnitom-benchmarking-theory-of-mind-in-llms",
           title: 'OmniToM - Benchmarking Theory of Mind in LLMs',
-          description: "arXiv preprint introducing an explicit belief-structure benchmark for evaluating Theory of Mind in large language models.",
+          description: "arXiv preprint, public project page, and benchmark release for explicit belief-structure evaluation of Theory of Mind in LLMs.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
             },},{id: "projects-detect-deception-tracking-through-eye-cues-technology",
