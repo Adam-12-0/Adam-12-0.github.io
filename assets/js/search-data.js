@@ -48,9 +48,14 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-omnitom-benchmarking-theory-of-mind-in-llms",
+          section: "News",},{id: "projects-cads-context-aware-detection-of-specialized-language",
+          title: 'CADS - Context-Aware Detection of Specialized Language',
+          description: "Ongoing REU NLP research mentorship on detecting context-dependent slang and specialized language.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/cads/";
+            },},{id: "projects-omnitom-benchmarking-theory-of-mind-in-llms",
           title: 'OmniToM - Benchmarking Theory of Mind in LLMs',
-          description: "arXiv preprint, public project page, and benchmark release for explicit belief-structure evaluation of Theory of Mind in LLMs.",
+          description: "NeurIPS 2026 accepted paper, project page, and benchmark release for explicit belief-structure evaluation of Theory of Mind in LLMs.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
             },},{id: "projects-detect-deception-tracking-through-eye-cues-technology",
