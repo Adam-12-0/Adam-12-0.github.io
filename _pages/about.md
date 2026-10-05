@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Computer Science Student · AI Research in Computer Vision and NLP
+subtitle: PhD Student and Graduate Research Assistant | Social Reasoning and Theory of Mind in LLMs
 
 profile:
   align: right
@@ -21,23 +21,22 @@ latest_posts:
   enabled: false
 ---
 
-I am Adam Bawatneh, a PhD Computer Science student at the University of Central Florida focused on AI research across **Computer Vision**, **Natural Language Processing**, and **large language model evaluation**.
+I am Adam Bawatneh, a Computer Science PhD student and Graduate Research Assistant at the University of Central Florida. My primary research focus is **social reasoning and Theory of Mind in large language models**: how models represent what different people know, believe, and infer.
 
-My current research centers on social reasoning and mental-state modeling in LLMs. My recent arXiv preprint, <a href="https://arxiv.org/abs/2605.26322" target="_blank">OmniToM: Benchmarking Theory of Mind in LLMs via Explicit Belief Modeling</a>, introduces a benchmark for evaluating whether models can construct explicit actor-specific belief structures rather than only answer endpoint Theory of Mind questions. The <a href="https://adam-12-0.github.io/omnitom-project/" target="_blank">project page</a> and <a href="https://github.com/Adam-12-0/omnitom-benchmark" target="_blank">benchmark release</a> are public.
+I co-authored <a href="https://arxiv.org/abs/2605.26322" target="_blank">OmniToM</a>, accepted to the NeurIPS 2026 Evaluations and Datasets Track. OmniToM evaluates whether models can recover structured, actor-specific beliefs from social narratives, beyond answering an endpoint question. The <a href="https://adam-12-0.github.io/omnitom-project/" target="_blank">project page</a> and <a href="https://github.com/Adam-12-0/omnitom-benchmark" target="_blank">benchmark</a> are public.
 
-Across projects, I work from idea to delivery: framing research questions, building technical pipelines, coordinating teams, running experiments, and communicating results through papers, demos, and presentations.
+My broader work includes NLP and computer vision. I am mentoring undergraduate REU student Valerie Lopez on CADS, an NLP system for detecting context-dependent slang and specialized language. I have also contributed to government research proposal development, including IARPA-focused proposals.
 
-## Research and Engineering Focus
+## Research Focus
 
-- Social reasoning and Theory of Mind evaluation in LLMs.
-- Benchmark construction with reproducible protocols and quality controls.
-- Multimodal AI workflows spanning text, vision, and behavioral signal analysis.
-- Applied ML system development across local compute, cloud APIs, and full-stack infrastructure.
+- Social reasoning and Theory of Mind in LLMs, including explicit belief modeling.
+- Evaluation methods and human-calibrated benchmarks for language models.
+- NLP methods for context-dependent language and specialized terminology.
+- Multimodal evaluation and responsible computer vision.
 
-## What I Bring
+## Selected Projects
 
-- Strong project leadership across research and engineering teams.
-- Experience turning ambiguous ideas into deployable systems and measurable outcomes.
-- A balance of technical depth, execution discipline, and clear communication.
+- <a href="/projects/cads/">CADS: Context-Aware Detection of Specialized Language</a>, ongoing REU research mentorship.
+- <a href="https://adam-12-0.github.io/omnitom-project/">OmniToM</a>, accepted to NeurIPS 2026.
 
-I am currently seeking AI Research and Machine Learning internship opportunities.
+I am seeking research internships focused on social reasoning, Theory of Mind, language models, and related evaluation projects.

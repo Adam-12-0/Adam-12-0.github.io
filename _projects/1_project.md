@@ -1,7 +1,7 @@
 ---
 layout: page
 title: OmniToM - Benchmarking Theory of Mind in LLMs
-description: arXiv preprint, public project page, and benchmark release for explicit belief-structure evaluation of Theory of Mind in LLMs.
+description: NeurIPS 2026 accepted paper, project page, and benchmark release for explicit belief-structure evaluation of Theory of Mind in LLMs.
 img: assets/img/projects/omnitom_paper_preview.png
 importance: 1
 category: research
@@ -9,7 +9,7 @@ github: https://github.com/Adam-12-0/omnitom-benchmark
 keywords: OmniToM, Theory of Mind, large language models, LLM evaluation, belief modeling, social reasoning, benchmark, arXiv, Adam Bawatneh
 ---
 
-**OmniToM** is my arXiv preprint and benchmark release for evaluating Theory of Mind in large language models through explicit belief-structure modeling rather than endpoint question answering alone.
+**OmniToM** is my NeurIPS 2026 accepted paper and benchmark release for evaluating Theory of Mind in large language models through explicit belief-structure modeling rather than endpoint question answering alone.
 
 ![First page preview of the OmniToM arXiv preprint](/assets/img/projects/omnitom_paper_preview.png)
 
