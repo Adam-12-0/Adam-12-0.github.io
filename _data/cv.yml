@@ -17,8 +17,8 @@
 - title: Summary
   type: list
   contents:
-    - PhD Computer Science student at the University of Central Florida focused on AI research in Computer Vision and Natural Language Processing.
-    - 4.00 GPA with research emphasis in social reasoning, language model evaluation, and benchmark design.
+    - PhD Computer Science student at the University of Central Florida with a primary research interest in social reasoning and Theory of Mind, and experience in NLP and Computer Vision.
+    - 4.00 GPA with research experience in language-model evaluation and benchmark design.
     - Experienced in LLM-based inference, evaluation, and research pipelines across local clusters and API-based systems.
 
 - title: Education
@@ -73,9 +73,9 @@
 - title: Current Research Areas
   type: list
   contents:
-    - Theory of Mind benchmarking for social reasoning and belief modeling in LLMs.
-    - Language model evaluation across open- and closed-source model families.
-    - Human-calibrated benchmark design for robust and scalable model auditing.
+    - Social reasoning and Theory of Mind, mental-state representations, and how AI systems use social context.
+    - Interest in exploring these questions across language and multimodal settings, including generative AI and agent systems.
+    - Research experience in language-model evaluation and human-calibrated benchmark design.
 
 - title: Selected Documented Projects
   type: time_table
