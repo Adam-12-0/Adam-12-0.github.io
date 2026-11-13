@@ -17,7 +17,7 @@
 - title: Summary
   type: list
   contents:
-    - PhD Computer Science student at the University of Central Florida researching social reasoning and Theory of Mind, with current work on social reasoning in simulated societies.
+    - PhD Computer Science student at the University of Central Florida with a primary research interest in social reasoning and Theory of Mind, and experience in NLP and Computer Vision.
     - 4.00 GPA with research experience in language-model evaluation and benchmark design.
     - Experienced in LLM-based inference, evaluation, and research pipelines across local clusters and API-based systems.
 
@@ -75,7 +75,6 @@
   contents:
     - Social reasoning and Theory of Mind, mental-state representations, and how AI systems use social context.
     - Interest in exploring these questions across language and multimodal settings, including generative AI and agent systems.
-    - Current work on social reasoning in simulated societies.
     - Research experience in language-model evaluation and human-calibrated benchmark design.
 
 - title: Selected Documented Projects
