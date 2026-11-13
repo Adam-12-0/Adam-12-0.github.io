@@ -1505,3 +1505,44 @@ figure.cover {
 mjx-container[jax="CHTML"][display="true"] {
   overflow-x: auto;
 }
+
+// Homepage contact links and recent research.
+.homepage-links,
+.highlight-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+
+  a {
+    overflow-wrap: anywhere;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}
+
+.homepage-links {
+  margin: 1rem 0 1.5rem;
+  font-size: 0.95rem;
+}
+
+.research-highlight {
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  border: 1px solid var(--global-divider-color);
+  border-left: 4px solid var(--global-theme-color);
+  border-radius: 0.4rem;
+  background: var(--global-card-bg-color);
+
+  .highlight-label {
+    margin-bottom: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--global-theme-color);
+  }
+
+  h2 {
+    margin-top: 0;
+    font-size: 1.35rem;
+    line-height: 1.4;
+  }
+}

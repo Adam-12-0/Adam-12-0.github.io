@@ -1,0 +1,14 @@
+{% assign contact = site.data.socials %}
+{% assign general_info = site.data.cv | where: 'title', 'General Information' | first %}
+{% assign phone = general_info.contents | where: 'name', 'Phone' | first %}
+<nav class="homepage-links" aria-label="Contact and profile links">
+  <a href="mailto:{{ contact.email | encode_email }}">{{ contact.email }}</a>
+  {% if phone %}
+    <a href="tel:{{ phone.value | remove: '(' | remove: ')' | remove: ' ' | remove: '-' }}">{{ phone.value }}</a>
+  {% endif %}
+  <a href="{{ contact.cv_pdf | relative_url }}">CV / Resume</a>
+  <a href="https://scholar.google.com/citations?user={{ contact.scholar_userid }}">Google Scholar</a>
+  <a href="https://www.linkedin.com/in/{{ contact.linkedin_username }}/">LinkedIn</a>
+  <a href="https://github.com/{{ contact.github_username }}">GitHub</a>
+  <a href="https://orcid.org/{{ contact.orcid_id }}">ORCID</a>
+</nav>

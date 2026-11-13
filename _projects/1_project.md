@@ -5,7 +5,7 @@ description: NeurIPS 2026 accepted paper, project page, and benchmark release fo
 img: assets/img/projects/omnitom_paper_preview.png
 importance: 1
 category: research
-github: https://github.com/Adam-12-0/omnitom-benchmark
+github: https://github.com/BridgeAI-Lab/OMNITOM
 keywords: OmniToM, Theory of Mind, large language models, LLM evaluation, belief modeling, social reasoning, benchmark, arXiv, Adam Bawatneh
 ---
 
@@ -19,8 +19,9 @@ keywords: OmniToM, Theory of Mind, large language models, LLM evaluation, belief
 - **Authors:** Adam Bawatneh, Sagar Sapkota, Amrit Singh Bedi, Santu Karmaker, Mubarak Shah
 - **arXiv:** <a href="https://arxiv.org/abs/2605.26322" target="_blank">arXiv:2605.26322</a>
 - **PDF:** <a href="https://arxiv.org/pdf/2605.26322" target="_blank">arXiv PDF</a>
-- **Project page:** <a href="https://adam-12-0.github.io/omnitom-project/" target="_blank">adam-12-0.github.io/omnitom-project</a>
-- **Benchmark release:** <a href="https://github.com/Adam-12-0/omnitom-benchmark" target="_blank">Adam-12-0/omnitom-benchmark</a>
+- **Project page:** <a href="https://bridgeai-lab.github.io/OMNITOM/" target="_blank">bridgeai-lab.github.io/OMNITOM</a>
+- **Dataset:** <a href="https://huggingface.co/datasets/BridgeAI-Lab/omnitom-benchmark" target="_blank">Hugging Face</a>
+- **Code and benchmark release:** <a href="https://github.com/BridgeAI-Lab/OMNITOM" target="_blank">BridgeAI-Lab/OMNITOM</a>
 
 ## What OmniToM Measures
 
