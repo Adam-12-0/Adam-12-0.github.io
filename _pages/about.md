@@ -22,7 +22,9 @@ latest_posts:
   enabled: false
 ---
 
-I am Adam Bawatneh, a Computer Science PhD student and Graduate Research Assistant at the University of Central Florida. My primary research focus is **social reasoning and Theory of Mind**, including mental-state representations and how AI systems use social context. My current work includes language-model research, and I am interested in exploring these questions across language and multimodal settings, including generative AI and agent systems.
+I am Adam Bawatneh, a Computer Science PhD student and Graduate Research Assistant at the University of Central Florida. My primary research focus is **social reasoning and Theory of Mind**, including mental-state representations and how AI systems use social context.
+
+My current work focuses on **social reasoning in simulated societies**. I am also interested in exploring these questions across language and multimodal settings, including generative AI and agent systems.
 
 <section class="research-highlight" aria-labelledby="research-highlight-title">
   <p class="highlight-label">Research highlight · Accepted to NeurIPS 2026</p>
@@ -40,7 +42,7 @@ My broader work includes NLP and computer vision. I am mentoring undergraduate R
 
 ## Research Focus
 
-- Social reasoning and Theory of Mind, mental-state representations, and social context in AI.
+- Social reasoning and Theory of Mind, including current work in simulated societies.
 - Evaluation methods and human-calibrated benchmarks for language models.
 - NLP methods for context-dependent language and specialized terminology.
 - Multimodal evaluation and responsible computer vision.

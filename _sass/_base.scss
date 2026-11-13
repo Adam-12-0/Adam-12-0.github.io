@@ -1526,6 +1526,7 @@ mjx-container[jax="CHTML"][display="true"] {
 }
 
 .research-highlight {
+  clear: both;
   display: flow-root;
   margin: 1.5rem 0;
   padding: 1.25rem;
@@ -1545,5 +1546,22 @@ mjx-container[jax="CHTML"][display="true"] {
     margin-top: 0;
     font-size: 1.35rem;
     line-height: 1.4;
+  }
+}
+
+@media (max-width: 575px) {
+  .post .profile {
+    float: none !important;
+    margin: 0 auto 1.5rem;
+    text-align: center;
+  }
+
+  .research-highlight {
+    padding: 1rem;
+  }
+
+  .homepage-links {
+    gap: 0.5rem 0.85rem;
+    line-height: 1.7;
   }
 }

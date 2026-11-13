@@ -12,13 +12,14 @@ contact_note: >
 
 description: >
   Adam Bawatneh is a PhD Computer Science student at the University of Central Florida
-  whose primary research interest is social reasoning and Theory of Mind, with experience in language models, NLP, and Computer Vision.
+  researching social reasoning and Theory of Mind, with current work on social reasoning in simulated societies
+  and experience in language models, NLP, and computer vision.
 
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 
-keywords: Adam Bawatneh, Adam Bawanthe, UCF, University of Central Florida, AI, Computer Vision, NLP, Machine Learning, PhD, LLMs, Theory of Mind, OmniToM, social reasoning, benchmark evaluation, multimodal
+keywords: Adam Bawatneh, Adam Bawanthe, UCF, University of Central Florida, AI, Computer Vision, NLP, Machine Learning, PhD, LLMs, Theory of Mind, OmniToM, social reasoning, simulated societies, social simulation, benchmark evaluation, multimodal
 lang: en
 icon: ⚛️
 
@@ -51,7 +52,7 @@ repo_trophies:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
