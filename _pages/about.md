@@ -21,7 +21,7 @@ latest_posts:
   enabled: false
 ---
 
-I am Adam Bawatneh, a Computer Science PhD student and Graduate Research Assistant at the University of Central Florida. My primary research focus is **social reasoning and Theory of Mind**, including mental-state representations and how AI systems use social context. My broader research interests include the verification of complex systems and the application of Theory of Mind to simulating societies.
+I am Adam Bawatneh, a Computer Science PhD student and Graduate Research Assistant at the University of Central Florida. My primary research focus is **social reasoning and Theory of Mind**, including mental-state representations and how AI systems use social context. I am broadly interested in applying Theory of Mind across different areas, including agent systems, and in the verification of complex systems. My current research focuses on using Theory of Mind to simulate societies.
 
 ## Research highlight
 
