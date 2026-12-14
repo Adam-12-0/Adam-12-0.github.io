@@ -27,6 +27,15 @@ I am Adam Bawatneh, a Computer Science PhD student and Graduate Research Assista
 
 I led <a href="https://bridgeai-lab.github.io/OMNITOM/" target="_blank"><strong>OmniToM</strong></a>, **accepted to the NeurIPS 2026 Evaluations and Datasets Track**. OmniToM evaluates whether models can recover structured, actor-specific beliefs from social narratives, beyond answering an endpoint question. The <a href="https://bridgeai-lab.github.io/OMNITOM/" target="_blank">project page</a> and <a href="https://github.com/BridgeAI-Lab/OMNITOM" target="_blank">benchmark</a> are public.
 
+### OmniToM at NeurIPS 2026
+
+<video controls playsinline preload="none" aria-label="OmniToM NeurIPS 2026 talk" poster="{{ '/assets/img/omnitom-neurips-2026.jpg' | relative_url }}" style="display: block; width: 100%; max-width: 640px; aspect-ratio: 1972 / 1080; background: #111;">
+  <source src="{{ '/assets/video/omnitom-neurips-2026.mp4' | relative_url }}" type="video/mp4">
+  <a href="{{ '/assets/video/omnitom-neurips-2026.mp4' | relative_url }}">Watch the OmniToM talk</a>
+</video>
+
+[NeurIPS paper and poster listing](https://neurips.cc/virtual/2026/poster/138921) · [Open video]({{ '/assets/video/omnitom-neurips-2026.mp4' | relative_url }})
+
 My broader work includes NLP and computer vision. I am mentoring undergraduate REU student Valerie Lopez on CADS, an NLP system for detecting context-dependent slang and specialized language. I have also contributed to government research proposal development, including IARPA-focused proposals. I also review papers for NeurIPS, AAAI, and ACL.
 
 ## Research Focus
