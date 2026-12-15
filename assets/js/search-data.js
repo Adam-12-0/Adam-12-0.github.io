@@ -126,6 +126,20 @@ ninja.data = [{
           window.open("https://www.linkedin.com/in/adam-bawatneh-221a61290", "_blank");
         },
       },{
+        id: 'social-x',
+        title: 'X',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://twitter.com/abawatneh120", "_blank");
+        },
+      },{
+        id: 'social-huggingface_username',
+        title: 'Huggingface_username',
+        section: 'Socials',
+        handler: () => {
+          window.open("", "_blank");
+        },
+      },{
         id: 'social-rss',
         title: 'RSS Feed',
         section: 'Socials',
